@@ -1,0 +1,101 @@
+# =========================
+# .NET / C# Project
+# =========================
+
+bin/
+obj/
+publish/
+
+# Build outputs
+*.exe
+*.dll
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# NuGet
+*.nupkg
+packages/
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Python (your automation tool)
+__pycache__/
+*.pyc
+*.pyo
+
+# Installer outputs
+installer/*.exe
+
+# Ignore git automation script
+git_push.py
+
+
+
+# =============================
+# Python
+# =============================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# =============================
+# Build Outputs
+# =============================
+
+dist/
+build/
+*.exe
+
+# Your specific build output
+dist/ProjectBackupTool.exe
+
+# =============================
+# GUI / IDE Files
+# =============================
+
+.vscode/
+.idea/
+*.user
+*.suo
+
+# =============================
+# Logs & Temp
+# =============================
+
+*.log
+*.tmp
+
+# =============================
+# Project Backup Tool Specific
+# =============================
+
+# Ignore compiled python cache inside src
+src/**/__pycache__/
+
+# Ignore distribution packaging
+*.spec
+
+# Environment secrets
+.env
+
+# =============================
+# Git automation scripts (if you use)
+# =============================
+
+git_push.py
